@@ -1,0 +1,16 @@
+1991 -> released by Guido van Rossum
+
+py -> Dynamic typing, interpreted, high-level programming language
+
+.c , .cpp ---> .py(filename.extension) ---> .pyc (compiled bytecode)
+
+
+
+printf(""); -> 
+
+        py -> print()
+
+        py -> vs, pycharm
+
+        -> google -> python compiler
+            vs -> python interpreter
