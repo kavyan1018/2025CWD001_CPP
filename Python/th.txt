@@ -14,3 +14,16 @@ printf(""); ->
 
         -> google -> python compiler
             vs -> python interpreter
+
+-------------------------------------------
+
+oprators : 
+
+1. Arithmetic operators : +, -, *, /, %, **, //
+2. Comparison operators : ==, !=, >, <, >=, <=
+3. Assignment operators : =, +=, -=, *=, /=, %=, **=, //=
+4. Logical operators : and, or, not
+5. Bitwise operators : &, |, ^, ~, <<, >>
+6. Membership operators : in, not in
+7. Identity operators : is, is not
+8. Ternary operator : value_if_true if condition else value_if_false
